@@ -1,4 +1,4 @@
-# Gemini_Ai_Chatbot
+# Gemini_Ai_Chatbot : 
 “Day 1 Kaggle AI assignment: Personal assistant using Google Gemini API.”
 
 # Day 1 AI Assistant - Kaggle Assignment : 
