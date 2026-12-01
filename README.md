@@ -18,7 +18,7 @@ The assistant can chat via **command-line interface** and remembers past convers
 - Maintains conversation memory
 - Supports 'exit' command to stop the chat
 
-###  Features
+###  Features : 
 
 - Interactive chat in terminal
 - Works locally with Node.js
