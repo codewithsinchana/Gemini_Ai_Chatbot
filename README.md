@@ -7,7 +7,7 @@
 **Course**: Kaggle AI Agents Bootcamp  
 **Date**: 2025-11-11  
 
-##  Project Overview 
+##  Project Overview : 
 
 This project is my **Day 1 Kaggle assignment**.  
 It is a **personal AI assistant** built using **Node.js** and **Google Gemini API**.  
