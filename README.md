@@ -37,7 +37,7 @@ set GEMINI_API_KEY=YOUR_API_KEY_HERE
 
 1.To create a Folder:**First-agent** is a name of a Folder.
 
-    mkdir First-agent
+    mkdir First-agent 
     
     cd First-agent
 ------------------------------------------------------------------
