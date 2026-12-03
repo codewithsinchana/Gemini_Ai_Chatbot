@@ -27,7 +27,7 @@ The assistant can chat via **command-line interface** and remembers past convers
 
 - install **npm install** 
 
-**Windows**
+**Windows** 
 set GEMINI_API_KEY=YOUR_API_KEY_HERE
 
 **Linux/Mac**
