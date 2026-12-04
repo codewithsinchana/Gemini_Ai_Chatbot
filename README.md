@@ -60,7 +60,7 @@ You’ll now have : package.json , package-lock.json , node_modules
 
 --------------------------------------------------------------------
    
-5.Run:node Ai_Gemini_chatbot.js 
+5.Run:node Ai_Gemini_chatbot.js  
 
 --------------------------------------------------------------------------------------
 OUTPUT : 
