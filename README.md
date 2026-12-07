@@ -21,7 +21,7 @@ The assistant can chat via **command-line interface** and remembers past convers
 ###  Features : 
 
 - Interactive chat in terminal
-- Works locally with Node.js
+- Works locally with Node.js 
 
 #### Requirements:  
 
