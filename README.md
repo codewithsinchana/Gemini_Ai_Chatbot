@@ -4,7 +4,7 @@
 # Day 1 AI Assistant - Kaggle Assignment : 
 
 **Student**: Sinchana T R  
-**Course**: Kaggle AI Agents Bootcamp  
+**Course**: Kaggle AI Agents Bootcamp   
 **Date**: 2025-11-11 
 
 ##  Project Overview : 
