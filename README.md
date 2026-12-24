@@ -11,7 +11,7 @@
 
 This project is my **Day 1 Kaggle assignment**.  
 It is a **personal AI assistant** built using **Node.js** and **Google Gemini API**.  
-The assistant can chat via **command-line interface** and remembers past conversations.
+The assistant can chat via **command-line interface** and remembers past conversations. 
 
 - Uses **Gemini-2.5-flash** model
 - Friendly, helpful AI assistant
